@@ -1,6 +1,6 @@
-from simulador import portfolio_growth, historic_returns, scenario_comparison, npvs
-from visualizador import graph_scenarios_margin, graph_scenarios_profit, table_scenarios
-from exportador import export_to_json
+from simulator import portfolio_growth, historic_returns, scenario_comparison, npvs
+from visualization import graph_scenarios_margin, graph_scenarios_profit, table_scenarios
+from export import export_to_json
 from tabulate import tabulate
 
 # interactable menu 
