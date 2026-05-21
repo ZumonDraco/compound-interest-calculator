@@ -61,28 +61,6 @@ def portfolio_growth(initial_capital, anual_intrest, return_period, anual_time_f
             historic_data.append(data)
     return historic_data   
 
-#def portfolio_growth2(initial_capital, anual_intrest, return_period, anual_time_frame, periodic_payment):
-#    historic_data = []
-#    capital = initial_capital
-#    added_capital = 0
-#    r = anual_intrest / return_period
-#
-#    for year in range(anual_time_frame):
-#        for periodo in range(return_period):
-#            capital = capital * (1 + r) + periodic_payment   # interés primero, luego aporte
-#            added_capital += periodic_payment
-#
-#        data = {
-#            'year': year + 1,
-#            'total capital': capital,
-#            'accumulated payments': added_capital,
-#            'profit': capital - initial_capital - added_capital,
-#            'margin': (capital - initial_capital - added_capital) / (initial_capital + added_capital) * 100
-#        }
-#        historic_data.append(data)
-#
-#    return historic_data
-
 # iterates over a number of scenarios and returns all of the data from each one
 def scenario_comparison(scenarios):
     compiled_data = {}
